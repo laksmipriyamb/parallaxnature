@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    overflow-x: hidden;
+}
+.container {
+    position: relative;
+}
+
+.section10,
+.section20,
+.section30,
+.section40,
+.section50,
+.section60,
+.section70,
+.section80,
+.section90 {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+}
+
+.text0 {
+    position: absolute;
+    color: white;
+    top: 100px;
+    left: 585px;
+    font-size: 100px;
+    text-shadow: 2px 2px 2px black;
+    position: fixed
+}
+
+.section90 {
+    z-index: 1;
+    animation: zoom linear both;
+    animation-timeline: scroll();
+    animation-range: 0% 100%;
+}
+
+
+.section70 {
+    z-index: 3;
+    animation: zoom linear both;
+    animation-timeline: scroll();
+    animation-range: 0% 100%;
+}
+
+.section60 {
+    z-index: 4;
+    animation: zoom linear both;
+    animation-timeline: scroll();
+    animation-range: 0% 100%;
+}
+
+.section50 {
+    z-index: 5;
+    animation: zoom linear both;
+    animation-timeline: scroll();
+    animation-range: 0% 100%;
+}
+
+.section40 {
+    z-index: 6;
+    
+}
+
+.text0 {
+    z-index: 7;
+    animation: zoom linear both;
+    animation-timeline: scroll();
+    animation-range: 0% 100%;
+
+}
+
+.section30 {
+    z-index: 8;
+    
+}
+
+@keyframes zoom {
+    
+    0%   { transform: scale(1); }
+      90%  { transform: scale(1.5); }  /* super gradual zoom in */
+      100% { transform: scale(0.8); }  /* slow zoom out */
+}
+
+.section20 {
+    z-index: 9;
+    
+}
+
+.section10 {
+    z-index: 10;
+    
+}
+
+
+.content {
+    background-color: rgb(29, 11, 1);
+    width: 100%;
+    text-align: center;
+    top: 685px;
+    position: absolute;
+    z-index: 8;
+
+}
+
+.contentHead {
+    color: rgba(251, 128, 6, 0.83);
+    text-shadow: 2px 2px 2px black;
+    font-size: 60px;
+    padding-top: 50px;
+}
+
+.contentpara {
+    color: rgba(251, 128, 6, 0.688);
+    padding: 0px 10% 5% 10%;
+    font-size: 40px;
+}
